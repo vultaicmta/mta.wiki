@@ -11,7 +11,7 @@ Welcome to **Vultaic's** Wiki Page. In this section, you'll be able to locate al
   * [Privacy & Policy](#)
       * [Data Credibility](#)
   * [Website](#), [Discord](#)
-
+***
 * **[Server Features](#)**
   * [Login System](#)
   * [Server Logging](#)
@@ -28,7 +28,7 @@ Welcome to **Vultaic's** Wiki Page. In this section, you'll be able to locate al
   * [Head-up Display (HUD)](#)
   * [Userpanel](#)
   * [Scoreboard](#)
-
+***
 * **[Website Features](#)**
   * [Server Monitoring](#)
   * [Map Uploader](#)
